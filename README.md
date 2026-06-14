@@ -28,6 +28,7 @@ Built to help job seekers optimize their resumes for ATS systems and improve the
 - Frontend: HTML, CSS, JavaScript (vanilla)
 
 ## How to Run Locally
+
 1. Clone this repo
 2. Create a `.env` file in the root with your Google API key:
    GOOGLE_API_KEY=your_actual_key_here

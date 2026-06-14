@@ -41,21 +41,27 @@ python app.py
 5. Open http://localhost:5000 in your browser.
 
 Requirements
-See requirements.txt.
+• Python 3.8+
+• Flask
+• PyPDF2
+• google-generativeai
+• python-dotenv
 
 Why I Built This
 While actively job hunting for IT Support and Cybersecurity roles in the Greater Toronto Area, I kept running into ATS parsing issues and vague feedback on my resumes. I built this tool to automatically analyze my own resumes against real job descriptions, identify exact gaps, and get specific improvement suggestions.
 
 Screenshots
-<img width="2538" height="1496" alt="image" src="https://github.com/user-attachments/assets/d3d1a498-9fcf-4c85-9625-3c46f0bed27e" />
 
-<img width="1796" height="1216" alt="image" src="https://github.com/user-attachments/assets/6046f96a-04c4-4dc9-bc4e-71e3ed0c1c87" />
-
-<img width="908" height="870" alt="image" src="https://github.com/user-attachments/assets/21b6ec94-036b-49e2-bd0f-590a66977141" />
-
-<img width="856" height="588" alt="image" src="https://github.com/user-attachments/assets/201a0489-9ff3-4a98-a9bc-839e4849ae64" />
+Upload Screen <img width="2538" height="1496" alt="Upload Screen" src="https://github.com/user-attachments/assets/d3d1a498-9fcf-4c85-9625-3c46f0bed27e" />
 
 
+Results Dashboard <img width="1796" height="1216" alt="Results Dashboard" src="https://github.com/user-attachments/assets/6046f96a-04c4-4dc9-bc4e-71e3ed0c1c87" />
+
+
+Analysis Details <img width="908" height="870" alt="Analysis Details" src="https://github.com/user-attachments/assets/21b6ec94-036b-49e2-bd0f-590a66977141" />
+
+
+Another View <img width="856" height="588" alt="Another View" src="https://github.com/user-attachments/assets/201a0489-9ff3-4a98-a9bc-839e4849ae64" />
 
 
 Future Improvements
